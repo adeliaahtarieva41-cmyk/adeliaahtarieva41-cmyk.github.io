@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BikeShare - Аренда велосипедов</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-bicycle"></i>
+                <span>BikeShare</span>
+            </a>
+            
+            <!-- Бургер-меню для мобильных -->
+            <button class="burger-menu" id="burgerMenu" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#hero" class="nav-link">Главная</a></li>
+                    <li><a href="#about" class="nav-link">О проекте</a></li>
+                    <li><a href="#app" class="nav-link">Приложение</a></li>
+                    <li><a href="#action" class="nav-link">Как арендовать</a></li>
+                    <li><a href="#contact" class="nav-link">Контакты</a></li>
+                </ul>
+                <a href="#action" class="cta-button mobile-cta">Арендовать велосипед</a>
+            </nav>
+            <a href="#action" class="cta-button desktop-cta">Арендовать велосипед</a>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+        <!-- Первый экран - герой -->
+        <section id="hero" class="section">
+            <div class="container hero-content animate">
+                <h1 class="hero-title">Аренда велосипедов в вашем городе</h1>
+                <p class="hero-subtitle">BikeShare предлагает удобный и экологичный способ передвижения по городу. Более 500 велосипедов на 50 станциях по всему городу.</p>
+                <div class="hero-buttons">
+                    <a href="#about" class="cta-button">Узнать больше</a>
+                    <a href="#app" class="cta-button secondary-button">Скачать приложение</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Рассказ о проекте -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">О нашем проекте</h2>
+                <div class="about-content">
+                    <div class="about-text animate">
+                        <p>BikeShare — это сервис краткосрочной аренды велосипедов, созданный для улучшения городской мобильности и экологии. Наша цель — сделать велосипед доступным транспортом для каждого.</p>
+                        <p>Мы начали с 10 станций и 100 велосипедов. Сегодня наша сеть выросла до 50 станций и 500 велосипедов, что делает BikeShare лидером байкшеринга в регионе.</p>
+                        <p>Наши велосипеды оснащены современными технологиями: GPS-трекерами, электронными замками и встроенной навигацией. Все они готовы к комфортной поездке.</p>
+                        <a href="#action" class="cta-button">Начать аренду</a>
+                    </div>
+                    <div class="about-image animate">
+                        <img src="велик7.jpg" alt="Станция аренды велосипедов">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Преимущества -->
+        <section id="advantages" class="section">
+            <div class="container">
+                <h2 class="section-title">Наши преимущества</h2>
+                <p class="section-subtitle">Почему стоит выбрать именно наш сервис аренды велосипедов</p>
+                
+                <div class="advantages-grid">
+                    <div class="advantage-card animate">
+                        <div class="advantage-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Удобное приложение</h3>
+                        <p>Доступное для платформ Android и iOS приложение, через которое вы можете арендовать велосипед</p>
+                    </div>
+                    
+                    <div class="advantage-card animate">
+                        <div class="advantage-icon">
+                            <i class="fas fa-bicycle"></i>
+                        </div>
+                        <h3>Много велосипедов в городе</h3>
+                        <p>А это значит что хватит всем! Вы всегда сможете найти свободный велосипед</p>
+                    </div>
+                    
+                    <div class="advantage-card animate">
+                        <div class="advantage-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>Техническая поддержка</h3>
+                        <p>Круглосуточная техническая поддержка пользователей всегда поможет вам с проблемой</p>
+                    </div>
+                    
+                    <div class="advantage-card animate">
+                        <div class="advantage-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Более 100 мест для парковки</h3>
+                        <p>Наши точки для парковки велосипедов расположены по всему городу</p>
+                    </div>
+                    
+                    <div class="advantage-card animate">
+                        <div class="advantage-icon">
+                            <i class="fas fa-percentage"></i>
+                        </div>
+                        <h3>Выгодные тарифы</h3>
+                        <p>Поминутный или безлимитный тариф – выбирайте подходящий именно для вас</p>
+                    </div>
+                    
+                    <div class="advantage-card animate">
+                        <div class="advantage-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3>Удобная оплата</h3>
+                        <p>Оплата поездки происходит автоматически, вам только нужно закрыть замок велосипеда</p>
+                    </div>
+                </div>
+            </div>
+        </section>        
+
+        <!-- Мобильное приложение -->
+        <section id="app" class="section">
+            <div class="container">
+                <h2 class="section-title">Наше мобильное приложение</h2>
+                <div class="app-content">
+                    <div class="app-image animate">
+                        <img src="телефон.jpg" alt="Мобильное приложение BikeShare" class="app-screenshot">
+                        <div class="app-badges">
+                            <div class="app-badge">
+                                <i class="fab fa-apple"></i>
+                                <span>App Store</span>
+                            </div>
+                            <div class="app-badge">
+                                <i class="fab fa-google-play"></i>
+                                <span>Google Play</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="app-features animate">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div>
+                                <h3>Удобное приложение</h3>
+                                <p>Доступное для Android и iOS приложение для аренды велосипедов</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h3>Найдите ближайший велосипед</h3>
+                                <p>Карта покажет все доступные велосипеды и парковки рядом с вами</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-qrcode"></i>
+                            </div>
+                            <div>
+                                <h3>Быстрая разблокировка</h3>
+                                <p>Отсканируйте QR-код на велосипеде, чтобы начать поездку</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-credit-card"></i>
+                            </div>
+                            <div>
+                                <h3>Автоматическая оплата</h3>
+                                <p>Оплата происходит автоматически по окончании поездки</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Целевое действие -->
+        <section id="action" class="section">
+            <div class="container">
+                <h2 class="section-title">Как арендовать велосипед</h2>
+                <p class="section-subtitle">Всего 4 простых шага отделяют вас от поездки на нашем велосипеде</p>
+                
+                <div class="action-steps">
+                    <div class="step animate">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Зарегистрируйтесь</h3>
+                            <p>Скачайте приложение и создайте аккаунт, указав свои данные и привязав карту.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step animate">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Найдите велосипед</h3>
+                            <p>Откройте карту в приложении и выберите ближайший доступный велосипед.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step animate">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Разблокируйте</h3>
+                            <p>Отсканируйте QR-код на велосипеде или введите код из приложения.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step animate">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>Начните поездку</h3>
+                            <p>Прокатитесь по городу и завершите поездку на любой станции BikeShare.</p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Свяжитесь с нами</h2>
+                <div class="contact-container">
+                    <div class="contact-info animate">
+                        <h3 class="contact-title">Контактная информация</h3>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Адрес</h4>
+                                <p>ул. Велосипедная, 15<br>Казань, Россия</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Телефон</h4>
+                                <p>+7 927 307 28 77</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>ooobike@bikeshare.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4>Время работы</h4>
+                                <p>Пн-Пт: 9:00 - 20:00<br>Сб-Вс: 10:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form animate">
+                        <h3 class="contact-title">Отправить сообщение</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Ваше имя</label>
+                                <input type="text" id="name" class="form-control" placeholder="Введите ваше имя" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Ваш Email</label>
+                                <input type="email" id="email" class="form-control" placeholder="Введите ваш email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Сообщение</label>
+                                <textarea id="message" class="form-control" rows="5" placeholder="Введите ваше сообщение" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="cta-button submit-btn">Отправить сообщение</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="logo footer-logo">
+                    <i class="fas fa-bicycle"></i>
+                    <span>BikeShare</span>
+                </a>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Навигация</h4>
+                        <ul>
+                            <li><a href="#hero">Главная</a></li>
+                            <li><a href="#about">О проекте</a></li>
+                            <li><a href="#app">Приложение</a></li>
+                            <li><a href="#action">Как арендовать</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Контакты</h4>
+                        <ul>
+                            <li><a href="tel:+74951234567">+7 927 307 28 77</a></li>
+                            <li><a href="mailto:info@bikeshare.ru">ooobike@bikeshare.ru</a></li>
+                            <li>ул. Велосипедная, 15</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Поддержка</h4>
+                        <ul>
+                            <li><a href="#">Помощь</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Условия использования</a></li>
+                            <li><a href="#">Политика конфиденциальности</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" aria-label="ВКонтакте"><i class="fab fa-vk"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 BikeShare.</p>
+                <p>Сервис аренды велосипедов в вашем городе</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Бургер-меню
+        const burgerMenu = document.getElementById('burgerMenu');
+        const navMenu = document.getElementById('navMenu');
+        
+        burgerMenu.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            burgerMenu.classList.toggle('active');
+            document.body.classList.toggle('menu-open');
+        });
+        
+        // Закрытие меню при клике на ссылку
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                burgerMenu.classList.remove('active');
+                document.body.classList.remove('menu-open');
+            });
+        });
+        
+        // Плавная прокрутка по ссылкам
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Анимация при прокрутке
+        const observerOptions = {
+            threshold: 0.1
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+        
+        // Наблюдаем за элементами с классом animate
+        document.querySelectorAll('.animate').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // Обработка формы
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо! Ваше сообщение отправлено. Мы свяжемся с вами в ближайшее время.');
+            this.reset();
+        });
+        
+        // Закрытие меню при клике вне его области
+        document.addEventListener('click', (e) => {
+            if (!navMenu.contains(e.target) && !burgerMenu.contains(e.target) && navMenu.classList.contains('active')) {
+                navMenu.classList.remove('active');
+                burgerMenu.classList.remove('active');
+                document.body.classList.remove('menu-open');
+            }
+        });
+        
+        // Закрытие меню при изменении размера окна
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 992 && navMenu.classList.contains('active')) {
+                navMenu.classList.remove('active');
+                burgerMenu.classList.remove('active');
+                document.body.classList.remove('menu-open');
+            }
+        });
+    </script>
+</body>
+</html>
